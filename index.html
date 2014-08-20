@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Creative Nav</title>
+  <style>
+    nav { background: #2c3e50; padding: 20px; text-align: center; }
+    nav a { color: white; margin: 0 20px; text-decoration: none; position: relative; }
+    nav a::after { content: ''; position: absolute; width: 0; height: 3px; background: #1abc9c; bottom: -8px; left: 0; transition: 0.3s; }
+    nav a:hover::after { width: 100%; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Projects</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</body>
+</html>
